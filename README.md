@@ -1,0 +1,2 @@
+# Python-Variables-and-Data-Types-using-the-UCI-Iris-Dataset-with-Data-Analysis-and-Visualization.
+This project demonstrates the use of Python variables and data types on a public Iris dataset from the UCI Machine Learning Repository. It uses Pandas, NumPy, Matplotlib, and Seaborn for data handling, numerical calculations, data analysis, and visualization. The project includes Python code, outputs, charts, and findings to understand 
